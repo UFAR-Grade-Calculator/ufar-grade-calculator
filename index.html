@@ -1,1 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UFAR Grade Calculator (20-point scale)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>UFAR Grade Calculator</h1>
+    <p class="subtitle">20-point scale helper for UFAR students</p>
 
+    <!-- 1. Simple Average (Member 1) -->
+    <section class="card">
+      <h2>1. Simple Average</h2>
+      <p>Enter grades separated by commas (e.g., 12, 15.5, 18):</p>
+      <input type="text" id="avg-input" placeholder="12, 14, 16">
+      <button id="avg-btn">Calculate Average</button>
+      <div id="avg-result" class="result"></div>
+    </section>
+
+    <!-- 2. Weighted Average (Member 2) -->
+    <section class="card">
+      <h2>2. Weighted Average (with Coefficients)</h2>
+      <div id="weighted-rows">
+        <div class="row">
+          <input type="number" class="w-grade" placeholder="Grade (0-20)" min="0" max="20" step="0.1">
+          <input type="number" class="w-coeff" placeholder="Coeff (e.g. 2)" min="0.5" step="0.5">
+        </div>
+        <div class="row">
+          <input type="number" class="w-grade" placeholder="Grade (0-20)" min="0" max="20" step="0.1">
+          <input type="number" class="w-coeff" placeholder="Coeff (e.g. 3)" min="0.5" step="0.5">
+        </div>
+      </div>
+      <button id="add-row-btn" class="secondary">+ Add Course</button>
+      <button id="weighted-btn">Calculate Weighted</button>
+      <div id="weighted-result" class="result"></div>
+    </section>
+
+    <!-- 3. What do I need in the final? (Member 3) -->
+    <section class="card">
+      <h2>3. What Do I Need in the Final?</h2>
+      <div class="row">
+        <input type="number" id="current-grade" placeholder="Current Grade (0-20)" min="0" max="20" step="0.1">
+        <input type="number" id="final-weight" placeholder="Final Exam Weight % (e.g. 40)" min="1" max="99">
+        <input type="number" id="target-grade" placeholder="Target Grade (e.g. 10)" min="0" max="20" step="0.1">
+      </div>
+      <button id="final-btn">Calculate Needed Score</button>
+      <div id="final-result" class="result"></div>
+    </section>
+
+    <!-- 4. Pass / Fail Status (Member 4) -->
+    <section class="card">
+      <h2>4. Check Pass / Fail & Mention</h2>
+      <input type="number" id="status-input" placeholder="Enter Final Average (0-20)" min="0" max="20" step="0.1">
+      <button id="status-btn">Check Status</button>
+      <div id="status-result" class="result"></div>
+    </section>
+  </div>
+
+  <script src="average.js"></script>
+  <script src="weighted.js"></script>
+  <script src="final-needed.js"></script>
+  <script src="status.js"></script>
+</body>
+</html>
