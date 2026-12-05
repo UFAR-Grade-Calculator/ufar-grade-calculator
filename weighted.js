@@ -21,12 +21,13 @@ document.getElementById('weighted-btn').addEventListener('click', function () {
     const gVal = grades[i].value;
     const cVal = coeffs[i].value;
 
-    if (gVal === '' && cVal === '') continue;
+      if (gVal === '' && cVal === '') continue;
+
 
     const grade = parseFloat(gVal);
     const coeff = parseFloat(cVal);
 
-    if (isNaN(grade)  grade < 0  grade > 20  isNaN(coeff)  coeff <= 0) {
+    if (isNaN(grade) || grade < 0 || grade > 20 || isNaN(coeff) || coeff <= 0) {
       resultDiv.textContent = 'Please enter valid grades (0-20) and positive coefficients.';
       resultDiv.style.color = 'red';
       return;
@@ -40,9 +41,9 @@ document.getElementById('weighted-btn').addEventListener('click', function () {
     resultDiv.textContent = 'Please enter at least one grade and coefficient.';
     resultDiv.style.color = 'red';
     return;
-  }
+   }
 
   const weightedAvg = (totalWeighted / totalCoeffs).toFixed(2);
-  resultDiv.textContent = Weighted Average: ${weightedAvg} / 20 (Total Coeffs: ${totalCoeffs});
+  resultDiv.textContent = `Weighted Average: ${weightedAvg} / 20 (Total Coeffs: ${totalCoeffs})`;
   resultDiv.style.color = '#1a365d';
 });
