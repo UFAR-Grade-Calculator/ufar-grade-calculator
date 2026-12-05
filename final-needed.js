@@ -4,7 +4,47 @@ document.getElementById('final-btn').addEventListener('click', function () {
   const target = parseFloat(document.getElementById('target-grade').value);
   const resultDiv = document.getElementById('final-result');
 
-  if (isNaN(current)  current < 0  current > 20  isNaN(target)  target < 0  target > 20  isNaN(weight)  weight <= 0  weight >= 100) {
+  if (isNaN(current)) {
+    resultDiv.textContent = 'Enter valid grades (0-20) and exam weight (1-99%).';
+    resultDiv.style.color = 'red';
+    return;
+  }
+  if (current < 0) {
+    resultDiv.textContent = 'Enter valid grades (0-20) and exam weight (1-99%).';
+    resultDiv.style.color = 'red';
+    return;
+  }
+  if (current > 20) {
+    resultDiv.textContent = 'Enter valid grades (0-20) and exam weight (1-99%).';
+    resultDiv.style.color = 'red';
+    return;
+  }
+  if (isNaN(target)) {
+    resultDiv.textContent = 'Enter valid grades (0-20) and exam weight (1-99%).';
+    resultDiv.style.color = 'red';
+    return;
+  }
+  if (target < 0) {
+    resultDiv.textContent = 'Enter valid grades (0-20) and exam weight (1-99%).';
+    resultDiv.style.color = 'red';
+    return;
+  }
+  if (target > 20) {
+    resultDiv.textContent = 'Enter valid grades (0-20) and exam weight (1-99%).';
+    resultDiv.style.color = 'red';
+    return;
+  }
+  if (isNaN(weight)) {
+    resultDiv.textContent = 'Enter valid grades (0-20) and exam weight (1-99%).';
+    resultDiv.style.color = 'red';
+    return;
+  }
+  if (weight <= 0) {
+    resultDiv.textContent = 'Enter valid grades (0-20) and exam weight (1-99%).';
+    resultDiv.style.color = 'red';
+    return;
+  }
+  if (weight >= 100) {
     resultDiv.textContent = 'Enter valid grades (0-20) and exam weight (1-99%).';
     resultDiv.style.color = 'red';
     return;
