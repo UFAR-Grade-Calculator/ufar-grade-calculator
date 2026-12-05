@@ -5,8 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>UFAR Grade Calculator (20-point scale)</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
 </head>
 <body>
+  <script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('sw.js');
+  }
+</script>
   <div class="container">
     <h1>UFAR Grade Calculator</h1>
     <p class="subtitle">20-point scale helper for UFAR students</p>
