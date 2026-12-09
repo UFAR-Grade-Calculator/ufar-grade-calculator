@@ -1,12 +1,38 @@
-UFAR Grade Calculator
-Live App: https://ufar-grade-calculator.github.io/ufar-grade-calculator/
-What the app does
-A simple web application built for UFAR students using the 20-point grading scale. It calculates simple averages, weighted averages with coefficients, required final exam scores, and pass/fail status with French honors (mentions).
-Team Members & Features
-Member 1 (Armen Sardaryan): Simple Average calculation (average.js)
-Member 2 (Hayk Sargsyan): Weighted Average with coefficients (weighted.js)
-Member 3 (Tigran Antonyan): "What do I need in the final?" calculator (final-needed.js)
-Member 4 (Edgar Sargsyan): Pass/Fail status and honors (status.js)
-How to run on a laptop
-Download or clone this repository.
-Double-click index.html to open it in any web browser. No installation or server is required.
+# 🎓 UFAR Grade Calculator (20-Point Scale)
+
+![Status](https://shields.io)
+![Scale](https://shields.io)
+
+A clean and intuitive web application designed specifically for **French University in Armenia (UFAR)** students to easily track and calculate their academic performance using the 20-point grading system.
+
+🔗 **[Live Demo — Open UFAR Grade Calculator](https://github.io)**
+
+---
+
+## ✨ Features
+
+* **📊 Simple Average:** Quickly calculate the arithmetic mean of multiple grades.
+* **⚖️ Weighted Average:** Compute accurate averages taking into account specific course coefficients.
+* **🎯 Final Exam Target:** Find out the exact score needed on your final exam to reach your desired overall grade.
+* **🏆 Pass / Fail & Mentions:** Instantly check your pass status along with official French academic honors (*Assez Bien*, *Bien*, *Très Bien*).
+
+---
+
+## 👥 Team & Modules
+
+| Team Member | Feature / Responsibility | File |
+| :--- | :--- | :--- |
+| **Armen Sardaryan** | Simple Average Calculation | `average.js` |
+| **Hayk Sargsyan** | Weighted Average with Coefficients | `weighted.js` |
+| **Tigran Antonyan** | Final Exam Score Predictor | `final-needed.js` |
+| **Edgar Sargsyan** | Pass/Fail Status & French Mentions | `status.js` |
+
+---
+
+## 🚀 How to Run Locally
+
+No installation, dependencies, or local server required:
+
+1. **Download** or **clone** this repository to your computer.
+2. Locate and double-click the `index.html` file.
+3. The app will launch directly in your default web browser.
