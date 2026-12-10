@@ -1,0 +1,30 @@
+name: Project Checks
+
+on:
+  pull_request:
+    branches: [ main ]
+  push:
+    branches: [ main ]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Check required files exist
+        run: |
+          test -f index.html
+          test -f style.css
+          test -f average.js
+          test -f weighted.js
+          test -f final-needed.js
+          test -f status.js
+
+      - name: Check JavaScript syntax
+        run: |
+          node --check average.js
+          node --check weighted.js
+          node --check final-needed.js
+          node --check status.js
