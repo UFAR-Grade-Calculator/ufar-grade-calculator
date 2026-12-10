@@ -7,6 +7,7 @@ A clean and intuitive web application designed specifically for **French Univers
 
 🔗 **[Live Demo — Open UFAR Grade Calculator](https://github.io)**
 
+
 ---
 
 ## ✨ Features
