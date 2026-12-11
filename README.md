@@ -1,20 +1,18 @@
 🎓 UFAR Grade Calculator (20-Point Scale)
 Status
 Scale
-A clean and intuitive web application designed specifically for French University in Armenia (UFAR) students to easily track and calculate their academic performance using the 20-point grading system.
-🔗 Live Demo: Open UFAR Grade Calculator (https://ufar-grade-calculator.github.io/ufar-grade-calculator/)
+A web tool built for <b>French University in Armenia (UFAR)</b> students to compute grades on the 20-point scale.
+🔗 <b><a href="https://github.io">Live Demo: Open UFAR Grade Calculator</a></b>
 ✨ Features
-📊 Simple Average: Quickly calculate the arithmetic mean of multiple grades.
-⚖️ Weighted Average: Compute accurate averages taking into account specific course coefficients.
-🎯 Final Exam Target: Find out the exact score needed on your final exam to reach your desired overall grade.
-🏆 Pass / Fail & Mentions: Instantly check your pass status along with official French academic honors (Assez Bien, Bien, Très Bien).
+📊 <b>Simple Average:</b> Get the arithmetic mean of your grades.
+⚖️ <b>Weighted Average:</b> Compute averages with course coefficients.
+🎯 <b>Final Exam Target:</b> See the exam score needed to reach your goal.
+🏆 <b>Pass / Fail & Mentions:</b> View pass status and French honors.
 👥 Team & Modules
-Armen Sardaryan: Simple Average Calculation (average.js)
-Hayk Sargsyan: Weighted Average with Coefficients (weighted.js)
-Tigran Antonyan: Final Exam Score Predictor (final-needed.js)
-Edgar Sargsyan: Pass/Fail Status & French Mentions (status.js)
+<b>Armen Sardaryan:</b> Simple Average (average.js)
+<b>Hayk Sargsyan:</b> Weighted Average (weighted.js)
+<b>Tigran Antonyan:</b> Final Exam Predictor (final-needed.js)
+<b>Edgar Sargsyan:</b> Pass/Fail & Mentions (status.js)
 🚀 How to Run Locally
-No installation, dependencies, or local server required:
-Download or clone this repository to your computer.
-Locate and double-click the index.html file.
-The app will launch directly in your default web browser.
+Clone or download this repository.
+Double-click index.html to open it in your browser.
