@@ -1,0 +1,35 @@
+name: Checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Check required files
+        run: |
+          test -f index.html
+          test -f style.css
+          test -f manifest.json
+
+      - name: Check JS syntax
+        run: |
+          for f in *.js; do
+            echo “Checking $f”
+            node —check “$f”
+          done
+
+      - name: Validate manifest.json
+        run: node -e “JSON.parse(require(‘fs’).readFileSync(‘manifest.json’,’utf8’))”
