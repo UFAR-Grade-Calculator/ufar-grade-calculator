@@ -4,7 +4,7 @@
 ![Scale](https://shields.io)
 A clean and intuitive web application designed specifically for <b>French University in Armenia (UFAR)</b> students to easily track and calculate their academic performance using the 20-point grading system.
 
-🔗 <b><a href="https://github.io">Live Demo: Open UFAR Grade Calculator</a></b>
+🔗 <b><a href="https://ufar-grade-calculator.github.io/ufar-grade-calculator/
 
 <hr>
 
