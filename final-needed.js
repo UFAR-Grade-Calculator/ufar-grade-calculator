@@ -1,17 +1,21 @@
-
 document.getElementById('final-btn').addEventListener('click', function () {
-  const current = parseFloat(document.getElementById('current-grade').value);
-  const weight = parseFloat(document.getElementById('final-weight').value);
-  const target = parseFloat(document.getElementById('target-grade').value);
   const resultDiv = document.getElementById('final-result');
+  const currentRaw = document.getElementById('current-grade').value.trim();
+  const targetRaw = document.getElementById('target-grade').value.trim();
+  const weightRaw = document.getElementById('final-weight').value.trim();
+
+  // Number('') is 0, so empty fields must be rejected explicitly
+  const current = currentRaw === '' ? NaN : Number(currentRaw);
+  const target = targetRaw === '' ? NaN : Number(targetRaw);
+  const weight = weightRaw === '' ? NaN : Number(weightRaw);
 
   if (
-    isNaN(current) || current < 0 || current > 20 ||
-    isNaN(target) || target < 0 || target > 20 ||
-    isNaN(weight) || weight < 1 || weight > 99
+    !Number.isFinite(current) || current < 0 || current > 20 ||
+    !Number.isFinite(target) || target < 0 || target > 20 ||
+    !Number.isFinite(weight) || weight < 1 || weight > 99
   ) {
     resultDiv.textContent = 'Enter valid grades (0-20) and exam weight (1-99%).';
-    resultDiv.style.color = 'red';
+    resultDiv.className = 'result error';
     return;
   }
 
@@ -20,13 +24,13 @@ document.getElementById('final-btn').addEventListener('click', function () {
   const neededRounded = (Math.ceil(needed * 100 - 1e-9) / 100).toFixed(2);
 
   if (needed > 20 + 1e-9) {
-    resultDiv.textContent = 'You need ' + neededRounded + '/20. Unfortunately, this is mathematically impossible (> 20).';
-    resultDiv.style.color = '#c53030';
+    resultDiv.textContent = 'You need ' + neededRounded + ' / 20. Unfortunately, this is mathematically impossible (> 20).';
+    resultDiv.className = 'result error';
   } else if (needed <= 1e-9) {
     resultDiv.textContent = 'Even with 0/20 on the final, you will reach your target.';
-    resultDiv.style.color = '#2f855a';
+    resultDiv.className = 'result success';
   } else {
     resultDiv.textContent = 'You need at least ' + neededRounded + ' / 20 on the final exam.';
-    resultDiv.style.color = '#1a365d';
+    resultDiv.className = 'result info';
   }
 });

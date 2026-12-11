@@ -1,33 +1,34 @@
 document.getElementById('status-btn').addEventListener('click', function () {
-  const grade = parseFloat(document.getElementById('status-input').value);
+  const raw = document.getElementById('status-input').value.trim();
+  const grade = raw === '' ? NaN : Number(raw);
   const resultDiv = document.getElementById('status-result');
 
-  if (isNaN(grade) || grade < 0 || grade > 20) {
+  if (!Number.isFinite(grade) || grade < 0 || grade > 20) {
     resultDiv.textContent = 'Please enter a valid average between 0 and 20.';
-    resultDiv.style.color = 'red';
+    resultDiv.className = 'result error';
     return;
   }
 
   let message = '';
-  let color = '';
+  let type = '';
 
   if (grade < 10) {
     message = `Result: FAIL (${grade}/20) — Retake required (Rattrapage).`;
-    color = '#c53030';
+    type = 'error';
   } else if (grade < 12) {
     message = `Result: PASS (${grade}/20) — Mention Passable.`;
-    color = '#2f855a';
+    type = 'success';
   } else if (grade < 14) {
     message = `Result: PASS (${grade}/20) — Mention Assez Bien.`;
-    color = '#2f855a';
+    type = 'success';
   } else if (grade < 16) {
     message = `Result: PASS (${grade}/20) — Mention Bien.`;
-    color = '#2f855a';
+    type = 'success';
   } else {
     message = `Result: PASS (${grade}/20) — Mention Très Bien!`;
-    color = '#2b6cb0';
+    type = 'excellent';
   }
 
   resultDiv.textContent = message;
-  resultDiv.style.color = color;
+  resultDiv.className = 'result ' + type;
 });
