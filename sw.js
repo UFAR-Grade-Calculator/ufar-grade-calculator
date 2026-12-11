@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ufar-calc-v2';
+const CACHE_NAME = 'ufar-calc-v3';
 const ASSETS = [
   './',
   './index.html',
@@ -8,7 +8,7 @@ const ASSETS = [
   './final-needed.js',
   './status.js',
   './manifest.json',
-  './icon.svg'
+  './assest/icon.svg'
 ];
 
 self.addEventListener('install', (e) => {
