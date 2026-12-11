@@ -27,9 +27,9 @@ jobs:
       - name: Check JS syntax
         run: |
           for f in *.js; do
-            echo “Checking $f”
-            node —check “$f”
+            echo Checking $f
+            node -c $f
           done
 
       - name: Validate manifest.json
-        run: node -e “JSON.parse(require(‘fs’).readFileSync(‘manifest.json’,’utf8’))”
+        run: python3 -m json.tool manifest.json
