@@ -18,18 +18,20 @@ document.getElementById('weighted-btn').addEventListener('click', function () {
   let totalCoeffs = 0;
 
   for (let i = 0; i < grades.length; i++) {
-    const gVal = grades[i].value;
-    const cVal = coeffs[i].value;
+    const gVal = grades[i].value.trim();
+    const cVal = coeffs[i].value.trim();
 
-      if (gVal === '' && cVal === '') continue;
+    // Skip completely empty rows
+    if (gVal === '' && cVal === '') continue;
 
+    const grade = Number(gVal);
+    const coeff = Number(cVal);
 
-    const grade = parseFloat(gVal);
-    const coeff = parseFloat(cVal);
-
-    if (isNaN(grade) || grade < 0 || grade > 20 || isNaN(coeff) || coeff <= 0) {
+    if (gVal === '' || cVal === '' ||
+        !Number.isFinite(grade) || grade < 0 || grade > 20 ||
+        !Number.isFinite(coeff) || coeff <= 0) {
       resultDiv.textContent = 'Please enter valid grades (0-20) and positive coefficients.';
-      resultDiv.style.color = 'red';
+      resultDiv.className = 'result error';
       return;
     }
 
@@ -39,11 +41,11 @@ document.getElementById('weighted-btn').addEventListener('click', function () {
 
   if (totalCoeffs === 0) {
     resultDiv.textContent = 'Please enter at least one grade and coefficient.';
-    resultDiv.style.color = 'red';
+    resultDiv.className = 'result error';
     return;
-   }
+  }
 
   const weightedAvg = (totalWeighted / totalCoeffs).toFixed(2);
   resultDiv.textContent = `Weighted Average: ${weightedAvg} / 20 (Total Coeffs: ${totalCoeffs})`;
-  resultDiv.style.color = '#1a365d';
+  resultDiv.className = 'result info';
 });

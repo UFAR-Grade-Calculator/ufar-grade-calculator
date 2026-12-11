@@ -1,11 +1,12 @@
 # 🎓 UFAR Grade Calculator (20-Point Scale)
 
-![Status](https://shields.io)
-![Scale](https://shields.io)
+![Status](https://img.shields.io/badge/status-active-brightgreen)
+![Scale](https://img.shields.io/badge/scale-0--20-blue)
 
 A clean and intuitive web application designed specifically for **French University in Armenia (UFAR)** students to easily track and calculate their academic performance using the 20-point grading system.
 
-🔗 **[Live Demo — Open UFAR Grade Calculator](https://github.io)**
+🔗 **[Live Demo — Open UFAR Grade Calculator](https://YOUR-USERNAME.github.io/ufar-grade-calculator/)**
+
 
 ---
 
