@@ -8,7 +8,7 @@ const ASSETS = [
   './final-needed.js',
   './status.js',
   './manifest.json',
-  './assest/icon.svg'
+  './assets/icon.svg'
 ];
 
 self.addEventListener('install', (e) => {
