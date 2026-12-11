@@ -2,14 +2,16 @@
   "name": "UFAR Grade Calculator",
   "short_name": "UFAR Grades",
   "start_url": "./index.html",
+  "scope": "./",
   "display": "standalone",
-  "background_color": "#f4f6f9",
+  "background_color": "#060913",
   "theme_color": "#1a365d",
   "icons": [
     {
-      "src": "https://flaticon.com",
-      "sizes": "512x512",
-      "type": "image/png"
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
     }
   ]
 }
